@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ritushree Mahata — AI and machine learning portfolio.">
+  <title>Ritushree Mahata | AI Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="#home" aria-label="Ritushree Mahata, home"><span class="brand-mark">RM</span><span>Ritushree Mahata</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="home">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> AI &amp; Machine Learning</p>
+        <h1 id="hero-title">Ritushree<br><span>Mahata</span></h1>
+        <p class="intro">M.Tech student at IIT Roorkee exploring generative AI, agentic systems, and machine learning for real-world problems.</p>
+        <div class="actions"><a class="button primary" href="#projects">Explore projects <span aria-hidden="true">↗</span></a><a class="button secondary" href="mailto:ritushree_m@ee.iitr.ac.in">Get in touch</a></div>
+      </div>
+      <div class="portrait-area">
+        <div class="portrait-frame"><img id="portrait" src="assets/photo-placeholder.svg" alt="Portrait placeholder for Ritushree Mahata"></div>
+        <div class="portrait-caption"><span>PROFILE PHOTO</span><label class="upload-label" for="photo-input">Preview a photo ↑</label><input id="photo-input" type="file" accept="image/jpeg,image/png,image/webp,image/gif"></div>
+        <p id="photo-status" class="photo-status" role="status">Add your photo in assets/photo.jpg to publish it.</p>
+        <div class="photo-controls" id="photo-controls" hidden><button id="download-photo" type="button">Save photo.jpg</button><button id="reset-photo" type="button">Cancel preview</button></div>
+      </div>
+    </section>
+    <section id="about" class="section wrap">
+      <div class="section-heading"><p class="eyebrow">01 / Background</p><h2>About me</h2></div>
+      <div class="about-grid">
+        <div><p>I work on machine learning across language, vision, audio, and physiological signals. My interests include understanding model limitations and building practical AI pipelines.</p>
+        <div class="tags"><span>Generative AI</span><span>Agentic AI</span><span>Deep learning</span><span>Computer vision</span></div></div>
+        <div class="education"><h3>Education</h3><p><strong>M.Tech · Advanced Instrumentation and Artificial Intelligence</strong><br>IIT Roorkee</p><p><strong>Undergraduate degree</strong><br>IIEST Shibpur</p></div>
+      </div>
+    </section>
+    <section id="projects" class="section wrap">
+      <div class="section-heading"><p class="eyebrow">02 / Selected work</p><h2>Projects</h2></div>
+      <div class="project-grid">
+        <article class="card"><p class="card-type">Language models · Research</p><h3>Subword Tokenization &amp; Number Reasoning</h3><p>Investigated how token boundaries affect numerical reasoning. Proposed a fragmentation score and explored digit-level tokenization and modular prompting.</p><div class="tags"><span>LLMs</span><span>Reasoning</span></div></article>
+        <article class="card"><p class="card-type">Healthcare · Time series</p><h3>PPG Measurement Under Motion Artifacts</h3><p>Developed CNN-BiLSTM and fully convolutional models for heart and respiratory rate estimation, evaluated with subject-independent validation.</p><div class="tags"><span>PyTorch</span><span>Signal processing</span></div></article>
+        <article class="card"><p class="card-type">AI agents · Application</p><h3>Multi-Agent Code Generation</h3><p>Built a Coder–Reviewer architecture with iterative refinement and automated testing using React, FastAPI, and Llama.</p><div class="tags"><span>React</span><span>FastAPI</span><span>LLMs</span></div></article>
+        <article class="card"><p class="card-type">Computer vision</p><h3>Real-Time Object Detection</h3><p>Fine-tuned YOLOv8s on PASCAL VOC and achieved 81.1% mAP at IoU 0.5.</p><div class="tags"><span>YOLOv8</span><span>OpenCV</span></div></article>
+        <article class="card"><p class="card-type">Generative vision</p><h3>Object-Centric Image Editing</h3><p>Combined segmentation and diffusion models for text-guided object replacement, insertion, and attribute editing.</p><div class="tags"><span>Stable Diffusion</span><span>SAM</span></div></article>
+        <article class="card"><p class="card-type">Audio · Deep learning</p><h3>Sound Event Detection</h3><p>Built a CRNN for 17 environmental sound classes using log-mel spectrograms, achieving 0.82 macro F1.</p><div class="tags"><span>CNN</span><span>BiGRU</span></div></article>
+        <article class="card"><p class="card-type">Healthcare · EEG</p><h3>Sleep Stage Classification</h3><p>Compared classifiers on EEG features from Sleep-EDF and PhysioNet, reaching 81.24% accuracy with Random Forest.</p><div class="tags"><span>Scikit-learn</span><span>EEG</span></div></article>
+      </div>
+    </section>
+    <section id="experience" class="section wrap">
+      <div class="section-heading"><p class="eyebrow">03 / Career</p><h2>Experience</h2></div>
+      <div class="timeline">
+        <article><p class="date">Jul – Nov 2026</p><div><h3>Teaching Assistant</h3><p class="organization">IIT Roorkee</p><p>Supported data structures tutorials, assignments, and student programming questions.</p></div></article>
+        <article><p class="date">May – Jul 2026</p><div><h3>Machine Learning Intern</h3><p class="organization">OkCredit</p><p>Built an inventory analytics pipeline with OCR, Llama, and XGBoost. The résumé reports 92% field-level extraction accuracy and an 85% reduction in invoice processing time.</p></div></article>
+        <article><p class="date">Sep 2022 – May 2023</p><div><h3>Graduate Engineer Trainee</h3><p class="organization">KION India</p><p>Developed control system designs, electrical layouts, schematics, and technical documentation.</p></div></article>
+      </div>
+    </section>
+    <section class="section wrap" aria-labelledby="skills-title">
+      <div class="section-heading"><p class="eyebrow">04 / Toolkit</p><h2 id="skills-title">Skills &amp; recognition</h2></div>
+      <div class="about-grid"><div><h3>Technical skills</h3><div class="tags"><span>Python</span><span>C++</span><span>SQL</span><span>PyTorch</span><span>TensorFlow</span><span>Scikit-learn</span><span>NumPy</span><span>Pandas</span><span>Matplotlib</span><span>Seaborn</span></div></div><div><h3>OkCredit Future Founders 2026</h3><p>Ranked 34th among 756 participating teams.</p></div></div>
+    </section>
+    <section id="contact" class="contact wrap"><p class="eyebrow">05 / Contact</p><h2>Let’s connect.</h2><p>For research, internships, or collaboration opportunities.</p><a class="button primary" href="mailto:ritushree_m@ee.iitr.ac.in">Email me ↗</a></section>
+  </main>
+  <footer class="wrap">© <span id="year">2026</span> Ritushree Mahata</footer>
+</body>
+</html>
